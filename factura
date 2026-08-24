@@ -1,0 +1,9 @@
+nombre = input("Ingresa el nombre del producto: ")
+precio = float(input("Ingresa el precio del producto: "))
+cantidad = int(input("Ingresa la cantidad: "))
+subtotal = precio * cantidad
+print("--- Resumen de la compra ---")
+print("Producto:", nombre)
+print("Precio:", precio)
+print("Cantidad:", cantidad)
+print("Subtotal:", subtotal)
